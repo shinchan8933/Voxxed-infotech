@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://voxxed-infotech.netlify.app/sitemap.xml
